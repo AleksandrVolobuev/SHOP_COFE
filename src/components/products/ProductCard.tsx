@@ -51,7 +51,7 @@ export function ProductCard({ product }: ProductCardProps) {
           </h3>
         </Link>
         
-        <p className="line-clamp-2 text-body text-gray-700">
+        <p className="line-clamp-2 text-body text-muted-foreground">
           {product.description}
         </p>
       </CardContent>

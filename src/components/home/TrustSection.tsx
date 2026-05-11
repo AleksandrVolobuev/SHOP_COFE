@@ -50,7 +50,7 @@ export function TrustSection() {
                   <h3 className="font-serif text-h5 text-card-foreground">
                     {item.title}
                   </h3>
-                  <p className="text-body text-gray-700 leading-relaxed">
+                  <p className="text-body text-muted-foreground leading-relaxed">
                     {item.description}
                   </p>
                 </CardContent>

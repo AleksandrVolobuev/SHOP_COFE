@@ -18,7 +18,7 @@ export function ContactPage() {
             <h1 className="font-serif text-h2 text-foreground">
               Мы поможем с выбором товара и поддержкой заказов
             </h1>
-            <p className="text-body text-gray-780">
+            <p className="text-body text-muted-foreground">
               По вопросам приготовления кофе, выбора подарков или помощи после
               покупки — свяжитесь с нами, и мы ответим с практическими
               рекомендациями.

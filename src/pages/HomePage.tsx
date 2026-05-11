@@ -22,7 +22,7 @@ export function HomePage() {
               <h2 className="font-serif text-h2 text-foreground">
                 Roasts worth opening the grinder for
               </h2>
-              <p className="max-w-2xl text-body text-gray-700">
+              <p className="max-w-2xl text-body text-muted-foreground">
                 A small curated lineup to keep the storefront working while the
                 broader catalog is still being assembled.
               </p>

@@ -49,7 +49,7 @@ export function CategorySection({ products, onSelectCategory }: CategorySectionP
         <h2 className="font-serif text-h2 text-foreground">
           Choose the path to your next cup
         </h2>
-        <p className="text-body text-gray-700">
+        <p className="text-body text-muted-foreground">
           From expressive single origins to everyday brewing tools, every
           category offers something unique for your coffee journey.
         </p>

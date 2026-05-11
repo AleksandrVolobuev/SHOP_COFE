@@ -88,7 +88,7 @@ export function HeroSection() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-white text-white hover:bg-white hover:text-black"
+                className="border-white/80 bg-black/20 text-white backdrop-blur-sm hover:bg-white hover:text-gray-900"
                 onClick={() => navigate("/about")}
               >
                 Learn More

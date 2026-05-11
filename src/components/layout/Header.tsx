@@ -1,10 +1,12 @@
-import { useState } from 'react';
+import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "@animaapp/playground-react-sdk";
 import {
   List,
   MagnifyingGlass,
+  Moon,
   ShoppingCart,
+  Sun,
   User,
   X,
 } from "@phosphor-icons/react";
@@ -39,6 +41,23 @@ export function Header({ cartCount, onCartOpen }: HeaderProps) {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
   const [isMobileOpen, setIsMobileOpen] = useState(false);
+  const [theme, setTheme] = useState<"light" | "dark">(() => {
+    if (typeof window === "undefined") {
+      return "light";
+    }
+
+    const savedTheme = window.localStorage.getItem("theme");
+    if (savedTheme === "light" || savedTheme === "dark") {
+      return savedTheme;
+    }
+
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  });
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", theme === "dark");
+    window.localStorage.setItem("theme", theme);
+  }, [theme]);
 
   const handleSearchSubmit = (event: React.FormEvent) => {
     event.preventDefault();
@@ -91,7 +110,7 @@ export function Header({ cartCount, onCartOpen }: HeaderProps) {
                       "px-4 py-2 text-sm font-medium transition-colors hover:text-primary",
                       isActive
                         ? "text-primary border-b-2 border-primary"
-                        : "text-muted-foreground"
+                        : "text-foreground/75"
                     )}
                     aria-current={isActive ? "page" : undefined}
                   >
@@ -105,6 +124,18 @@ export function Header({ cartCount, onCartOpen }: HeaderProps) {
 
         {/* Правая секция: поиск, корзина, пользователь */}
         <div className="flex items-center gap-2">
+          {/* Переключатель темы */}
+          <Button
+            variant="ghost"
+            size="icon"
+            onClick={() => setTheme((current) => (current === "dark" ? "light" : "dark"))}
+            className="text-foreground hover:bg-primary hover:text-primary-foreground"
+            aria-label={theme === "dark" ? "Включить светлую тему" : "Включить темную тему"}
+            title={theme === "dark" ? "Светлая тема" : "Темная тема"}
+          >
+            {theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
+          </Button>
+
           {/* Поиск */}
           {isSearchOpen ? (
             <form onSubmit={handleSearchSubmit} className="flex items-center gap-2">

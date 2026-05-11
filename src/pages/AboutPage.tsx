@@ -20,13 +20,13 @@ export function AboutPage() {
               Built around the calm discipline of better coffee
             </h1>
 
-            <p className="text-body text-gray-700">
+            <p className="text-body text-muted-foreground">
               Roast Ritual curates coffees and brewing tools that feel sensory,
               useful, and transparent. We focus on seasonal sourcing, fresh
               roasting, and equipment that supports repeatable quality at home.
             </p>
 
-            <p className="text-body text-gray-700">
+            <p className="text-body text-muted-foreground">
               Every product page is written to reduce uncertainty, helping
               customers choose with confidence through roast detail, origin
               notes, and practical guidance.

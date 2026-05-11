@@ -14,7 +14,7 @@ export function ProductPage() {
         <div className="section-shell bg-background">
           <div className="container space-y-4">
             <h1 className="font-serif text-h3">Product not found</h1>
-            <p className="text-body text-gray-700">
+            <p className="text-body text-muted-foreground">
               The requested product does not exist in the current demo catalog.
             </p>
             <Link to="/products" className="text-sm font-medium text-primary">
@@ -38,7 +38,7 @@ export function ProductPage() {
           <h1 className="font-serif text-h2 text-foreground">
             Fresh coffee and brewing essentials
           </h1>
-          <p className="max-w-2xl text-body text-gray-700">
+          <p className="max-w-2xl text-body text-muted-foreground">
             A lightweight fallback catalog is now wired into the app so routing
             and product pages work consistently.
           </p>

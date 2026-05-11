@@ -101,6 +101,55 @@
     --button-border-gradient: linear-gradient(90deg, hsl(28 70% 45%) 0%, hsl(32 60% 35%) 100%);
   }
 
+  .dark {
+    --background: 24 18% 9%;
+    --foreground: 35 38% 94%;
+    --card: 24 18% 12%;
+    --card-foreground: 35 38% 94%;
+    --popover: 24 18% 12%;
+    --popover-foreground: 35 38% 94%;
+    --primary: 32 52% 62%;
+    --primary-foreground: 24 22% 10%;
+    --secondary: 28 22% 24%;
+    --secondary-foreground: 35 38% 94%;
+    --muted: 24 16% 18%;
+    --muted-foreground: 35 14% 70%;
+    --accent: 28 20% 22%;
+    --accent-foreground: 35 38% 94%;
+    --destructive: 0 68% 54%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 28 14% 24%;
+    --input: 28 14% 24%;
+    --ring: 32 52% 62%;
+
+    --color-success-foreground: 145 45% 62%;
+    --color-warning: 38 88% 58%;
+    --color-warning-foreground: 24 22% 10%;
+    --color-hero: 24 20% 13%;
+    --color-hero-foreground: 35 38% 94%;
+    --color-navbar: 24 18% 10%;
+    --color-navbar-foreground: 35 38% 94%;
+    --color-cta: 32 52% 62%;
+    --color-cta-foreground: 24 22% 10%;
+    --color-cta-secondary: 28 20% 22%;
+    --color-cta-secondary-foreground: 35 38% 94%;
+    --color-cta-hover: 32 58% 68%;
+    --color-gray-50: 24 14% 92%;
+    --color-gray-100: 24 12% 84%;
+    --color-gray-200: 24 10% 74%;
+    --color-gray-300: 24 9% 64%;
+    --color-gray-400: 24 8% 54%;
+    --color-gray-500: 24 8% 44%;
+    --color-gray-600: 24 9% 34%;
+    --color-gray-700: 24 10% 26%;
+    --color-gray-780: 24 11% 22%;
+    --color-gray-800: 24 13% 16%;
+    --color-gray-900: 24 16% 10%;
+    --gradient-1: linear-gradient(135deg, hsl(24 20% 13%) 0%, hsl(28 28% 18%) 100%);
+    --gradient-2: linear-gradient(125deg, hsl(32 36% 31%) 0%, hsl(24 20% 12%) 100%);
+    --button-border-gradient: linear-gradient(90deg, hsl(32 65% 62%) 0%, hsl(28 48% 45%) 100%);
+  }
+
   * {
     @apply border-border;
   }
